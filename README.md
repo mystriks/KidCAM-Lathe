@@ -4,6 +4,8 @@ Browser-based CAM software and open-source CNC lathe designed for STEM education
 
 Full cnc-kit and software available at https://mystriks.eu/cnc-kit
 
+<img width="1665" height="884" alt="Gcode sender" src="https://github.com/user-attachments/assets/087f9adf-5ce2-43ce-8d53-3669a14c88fe" />
+
 ![KidCAM Interface](kidcam-ui.png)
 
 ## Overview
